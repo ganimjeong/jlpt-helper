@@ -1,3 +1,5 @@
+import { n1Decks } from "./n1Decks";
+
 export type JlptLevel = "N5" | "N4" | "N3" | "N2" | "N1" | "unknown";
 
 // "reading" (漢字読み): show kanji first, reveal the reading — JLPT 問題1.
@@ -33,7 +35,7 @@ export type VocabularyDeck = {
 const KR_BATCH = "kanji-reading-2026-05-25";
 const KR_DATE = "2026-05-25";
 
-export const decks: VocabularyDeck[] = [
+const n2AndOtherDecks: VocabularyDeck[] = [
   {
     id: "kanji-reading-a",
     title: "한자읽기_あ",
@@ -3492,3 +3494,5 @@ export const decks: VocabularyDeck[] = [
     ]
   }
 ];
+
+export const decks: VocabularyDeck[] = [...n1Decks, ...n2AndOtherDecks];

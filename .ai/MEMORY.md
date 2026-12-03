@@ -14,6 +14,13 @@ Long-lived project facts that should stay stable across Codex sessions.
   checked as not memorized
 - Deck organization: use the user's provided word batches as the primary deck
   boundary, not JLPT levels
+- Level grouping: the deck list groups decks by `jlptLevel` (N1 first) in
+  collapsible sections; N2 and 기타 start collapsed and the choice is kept in
+  localStorage (`jlpt-helper:collapsed-levels`)
+- N1 data: `src/data/n1Decks.ts` (vocab 1,250 + grammar 100, 2026-12-03);
+  a copy with per-page extraction JSON lives in `~/jlpt-n1-data/`
+- Data export: `vite build` emits `data/decks.json` (all decks) so other apps
+  can fetch `https://ganimjeong.github.io/jlpt-helper/data/decks.json`
 - Study rule: unchecked/memorized words do not appear in slides unless the user
   re-checks them or uses "study from the beginning" to reset the whole deck
 - Deck detail rule: the deck detail screen shows every word and allows manually

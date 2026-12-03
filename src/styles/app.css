@@ -1026,3 +1026,59 @@ button:focus-visible {
     min-height: 520px;
   }
 }
+
+.level-groups {
+  display: grid;
+  gap: 18px;
+}
+
+.level-group {
+  display: grid;
+  gap: 12px;
+}
+
+.level-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: #17201d;
+  background: #ffffff;
+  text-align: left;
+  box-shadow:
+    0 1px 2px rgb(28 39 36 / 0.05),
+    0 10px 24px rgb(28 39 36 / 0.06);
+  transition: transform 140ms ease-out;
+}
+
+.level-toggle:active {
+  transform: scale(0.99);
+}
+
+.level-name {
+  font-size: 1.15rem;
+  font-weight: 900;
+}
+
+.level-meta {
+  flex: 1;
+  color: #687371;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.level-chevron {
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid #687371;
+  border-bottom: 2px solid #687371;
+  transform: rotate(45deg) translateY(-3px);
+  transition: transform 180ms ease-out;
+}
+
+.level-toggle[aria-expanded="false"] .level-chevron {
+  transform: rotate(-45deg);
+}
